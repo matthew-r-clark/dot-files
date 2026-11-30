@@ -18,6 +18,10 @@
       config.lib.file.mkOutOfStoreSymlink
         "${config.home.homeDirectory}/dot-files/postgres/.psqlrc";
 
+    "nodemon.json".source =
+      config.lib.file.mkOutOfStoreSymlink
+        "${config.home.homeDirectory}/dot-files/nodemon/nodemon.json";
+
 
     ".claude/settings.json".source =
       config.lib.file.mkOutOfStoreSymlink
