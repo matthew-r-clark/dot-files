@@ -58,6 +58,10 @@
       config.lib.file.mkOutOfStoreSymlink
         "${config.home.homeDirectory}/dot-files/lazyclaude/config.json";
 
+    "finicky/finicky.ts".source =
+      config.lib.file.mkOutOfStoreSymlink
+        "${config.home.homeDirectory}/dot-files/finicky/finicky.ts";
+
 };
 
   home.activation = {
