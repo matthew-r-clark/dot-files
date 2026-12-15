@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Split the current tmux window into nvim | lazygit / claude panes.
 
-readonly EDITOR_COMMAND=nvim
+readonly EDITOR_COMMAND=n
 readonly GIT_COMMAND=lazygit
 readonly AGENT_COMMAND=claude
 readonly SIDE_COLUMN_WIDTH=45%
