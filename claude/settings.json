@@ -42,14 +42,14 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "bash ~/.claude/custom/statusline-command.sh"
   },
   "enabledPlugins": {
     "postman@claude-plugins-official": true,
-    "testmo@sembi-iq": true
+    "testmo@sembi-iq": true,
+    "github@anthropic-plugin-directory": true
   },
   "extraKnownMarketplaces": {
     "sembi-iq": {
