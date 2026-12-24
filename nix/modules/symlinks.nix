@@ -58,9 +58,9 @@
       config.lib.file.mkOutOfStoreSymlink
         "${config.home.homeDirectory}/dot-files/lazyclaude/config.json";
 
-    "finicky/finicky.ts".source =
+    "chrome-profile-manager/config.ts".source =
       config.lib.file.mkOutOfStoreSymlink
-        "${config.home.homeDirectory}/dot-files/finicky/finicky.ts";
+        "${config.home.homeDirectory}/dot-files/chrome-profile-manager/config.ts";
 
 };
 
