@@ -1,1 +1,0 @@
-../chrome-profile-manager/config.ts

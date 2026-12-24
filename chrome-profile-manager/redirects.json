@@ -1,0 +1,27 @@
+{
+  "redirects" : [
+    {
+      "browser" : "com.google.Chrome",
+      "match" : "contains",
+      "profile" : "Work",
+      "value" : "bouncie"
+    },
+    {
+      "browser" : "com.google.Chrome",
+      "match" : "contains",
+      "profile" : "Work",
+      "value" : "taillight"
+    },
+    {
+      "browser" : "com.google.Chrome",
+      "match" : "contains",
+      "profile" : "Personal",
+      "value" : "instagram"
+    },
+    {
+      "browser" : "org.mozilla.firefox",
+      "match" : "contains",
+      "value" : "youtube"
+    }
+  ]
+}
